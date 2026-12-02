@@ -4,41 +4,40 @@
   "description": "",
   "scripts": {
     "dev": "gulp",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "gulp build",
+    "start": "node dist/index.js"
   },
   "author": "Vladimir",
   "license": "ISC",
   "devDependencies": {
-    "@babel/preset-env": "^7.20.2",
-    "@types/adm-zip": "^0.5.0",
-    "@types/cors": "^2.8.13",
-    "@types/express": "^4.17.14",
-    "@types/express-handlebars": "^6.0.0",
-    "@types/multer": "^1.4.7",
-    "@types/node": "^18.11.9",
-    "@types/uuid": "^9.0.0",
-    "babel-loader": "^9.1.0",
-    "core-js": "^3.26.1",
-    "gulp": "^4.0.2",
-    "gulp-env": "^0.4.0",
-    "gulp-nodemon": "^2.5.0",
-    "gulp-rename": "^2.0.0",
-    "gulp-sass": "^5.1.0",
+    "@babel/core": "^7.29.16",
+    "@babel/preset-env": "^7.29.14",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^24.19.4",
+    "babel-loader": "^10.1.1",
+    "core-js": "^3.51.0",
+    "gulp": "^5.0.1",
+    "gulp-rename": "^2.1.0",
+    "gulp-sass": "^6.0.1",
     "gulp-sourcemaps": "^3.0.0",
-    "gulp-typescript": "^6.0.0-alpha.1",
-    "sass": "^1.56.1",
-    "ts-loader": "^9.4.2",
-    "typescript": "^5.0.3",
-    "webpack": "^5.77.0",
-    "webpack-cli": "^5.0.1",
+    "nodemon": "^3.1.14",
+    "sass": "^1.108.2",
+    "typescript": "6.0.3",
+    "webpack": "^5.113.0",
     "webpack-stream": "^7.0.0"
   },
   "dependencies": {
-    "adm-zip": "^0.5.9",
-    "cors": "^2.8.5",
-    "express": "^4.18.2",
-    "express-handlebars": "^6.0.6",
-    "multer": "^1.4.5-lts.1",
-    "uuid": "^9.0.0"
+    "adm-zip": "^0.6.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-handlebars": "^9.0.6",
+    "multer": "^2.5.0",
+    "uuid": "^14.0.3"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
